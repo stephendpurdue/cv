@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.9.2)  24 NOV 2026 09:42
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.9.2)  6 DEC 2026 11:45
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -595,45 +595,27 @@ Package hyperref Info: Link coloring OFF on input line 152.
 
 \c@mv@tabular=\count340
 \c@mv@boldtabular=\count341
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\@ifnextchar' on input line 171.
-
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <10.95> on input line 175.
+(Font)              <10.95> on input line 174.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 175.
+(Font)              <8> on input line 174.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 175.
-LaTeX Font Info:    Trying to load font information for U+lasy on input line 175.
-(C:\Users\steph\AppData\Local\Programs\MiKTeX\tex/latex/base\ulasy.fd
+(Font)              <6> on input line 174.
+LaTeX Font Info:    Trying to load font information for U+lasy on input line 174.
+ (C:\Users\steph\AppData\Local\Programs\MiKTeX\tex/latex/base\ulasy.fd
 File: ulasy.fd 1998/08/17 v2.2e LaTeX symbol font definitions
 )
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\@ifnextchar' on input line 186.
-
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <5> on input line 193.
+(Font)              <5> on input line 176.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <7> on input line 194.
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\@ifnextchar' on input line 211.
-
-LaTeX Font Info:    Trying to load font information for OMS+bch on input line 213.
-(C:\Users\steph\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\omsbch.fd
+(Font)              <7> on input line 196.
+LaTeX Font Info:    Trying to load font information for OMS+bch on input line 215.
+ (C:\Users\steph\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\omsbch.fd
 File: omsbch.fd 
 )
 LaTeX Font Info:    Font shape `OMS/bch/m/n' in size <10.95> not available
-(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 213.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\@ifnextchar' on input line 243.
-
-[1
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 215.
+ [1
 
 {C:/Users/steph/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/steph/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}] (SP MASTER CV.aux)
  ***********
@@ -641,18 +623,18 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
 Package rerunfilecheck Info: File `"SP MASTER CV".out' has not changed.
-(rerunfilecheck)             Checksum: 296B4CBB4A9023F6440F5E95BA928EFB;490.
+(rerunfilecheck)             Checksum: E4F8A5694CF19DD502A2AE46BCE803A6;390.
  ) 
 Here is how much of TeX's memory you used:
- 25331 strings out of 467871
- 487542 string characters out of 5418377
- 879194 words of memory out of 5000000
- 53787 multiletter control sequences out of 15000+600000
+ 25330 strings out of 467871
+ 487527 string characters out of 5418377
+ 880194 words of memory out of 5000000
+ 53786 multiletter control sequences out of 15000+600000
  652620 words of font info for 79 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  84i,9n,104p,470b,492s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/steph/AppData/Local/Programs/MiKTeX/fonts/type1/bitstrea/charter/bchb8a.pfb><C:/Users/steph/AppData/Local/Programs/MiKTeX/fonts/type1/bitstrea/charter/bchr8a.pfb><C:/Users/steph/AppData/Local/Programs/MiKTeX/fonts/type1/bitstrea/charter/bchri8a.pfb><C:/Users/steph/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/steph/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb>
-Output written on "SP MASTER CV.pdf" (1 page, 75780 bytes).
+Output written on "SP MASTER CV.pdf" (1 page, 75995 bytes).
 PDF statistics:
  64 PDF objects out of 1000 (max. 8388607)
  6 named destinations out of 1000 (max. 500000)

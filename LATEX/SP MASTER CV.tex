@@ -138,7 +138,7 @@
 
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.1in]}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
 
 \newcommand\sbullet[1][.5]{\mathbin{\vcenter{\hbox{\scalebox{#1}{$\bullet$}}}}}
@@ -156,7 +156,6 @@
 \begin{center}
     {\huge Stephen Purdue} \\ \vspace{2pt} 
   {\fontsize{8.5pt}{10pt}\selectfont
-  -
   London, UK ~
   -
   \href{mailto:stephendpurdue@gmail.com}{\color{blue}{stephendpurdue@gmail.com}} ~
@@ -168,36 +167,39 @@
 \end{center}
 
 %-----------EDUCATION-----------
-\section{\color{black}EDUCATION}
+\section{\texorpdfstring{\color{black}EDUCATION}{EDUCATION}}
   \resumeSubHeadingListStart
     \resumeSubheading
       {Royal Holloway, University of London}{London, UK}
-      {Master of Science, Artificial Intelligence}{Expected Graduation: Sep 2027}
+      {Master of Science in Artificial Intelligence}{Sep 2026 - Sep 2027}
+      \resumeItemListStart
+            \resumeItem{\normalsize{\textbf{Relevant Coursework:} Data Analysis, Advanced Distributed Systems, Large-Scale Data Storage and Processing, Natural Language Processing, Artificial Intelligence, Autonomous Intelligent Systems, Discrete Mathematics.}}
+            \resumeItemListEnd 
     \vspace{-2pt}
      \resumeSubheading
       {University of Winchester}{Winchester, UK}
-      {Bachelor of Science, Computer Game Development}{2023 - 2026}
+      {Bachelor of Science in Computer Game Development}{Sep 2023 - Sep 2026}
   \resumeSubHeadingListEnd
   \vspace{-10pt}
 
 
  
  %-----------EXPERIENCE-----------
-\section{\color{black}EXPERIENCE}
+\section{\texorpdfstring{\color{black}EXPERIENCE}{EXPERIENCE}}
   \resumeSubHeadingListStart
 
   \resumeSubheading
       {Corvian}{2026 - Present}
       {Founder}{Southampton, UK} 
       \resumeItemListStart
-            \resumeItem{\normalsize{Sole engineer at an early-stage startup; designed and shipped a scalable all-in-one kitchen management system to track invoices, recipes, and costing using Python, FastAPI, and TypeScript.}}
+            \resumeItem{\normalsize{Founder \& lead engineer at an early-stage startup; designed and shipped a scalable all-in-one kitchen management system to track invoices, recipes, and costing using Python, FastAPI, and TypeScript.}}
             \resumeItem{\normalsize{Reduced latency by 76\% by implementing AWS ElastiCache and improved scalability by implementing AWS Load Balancing. Designed and implemented a REST API with error handling and automated tests to support reliable service.}}
             \resumeItem{\normalsize{Secured scanned-invoice transfers to Amazon S3 with an AWS Lambda function, least-privilege IAM permissions, and business-based object organisation for reliable retrieval and auditability.}}
             \resumeItemListEnd  
   
   \resumeSubheading
       {Mustang Group}{2021 - Present}
-      {Sous-Chef, Chef de Partie}{Southampton, UK} 
+      {Sous-Chef}{Southampton, UK} 
       \resumeItemListStart
             \resumeItem{\normalsize{Led a five-person kitchen team through high-volume, deadline-driven service, solving problems rapidly and communicating directly with colleagues under pressure.}}
             \resumeItem{\normalsize{Mentored and trained 4-8 junior chefs and new starters per intake, maintaining consistent service standards and reducing onboarding time during high staff turnover.}}  
@@ -208,29 +210,29 @@
 \vspace{-12pt}
 
  %-----------PROJECTS-----------
-\section{\color{black}PROJECTS}    
+\section{\texorpdfstring{\color{black}PROJECTS}{PROJECTS}}    
     \resumeSubHeadingListStart
       \resumeProjectHeading{UNIX Shell}{Python, Linux}{\href{https://github.com/stephendpurdue/shelly}{\color{blue}\underline{GitHub}}}
       \resumeItemListStart
-        \resumeItem{\normalsize{Built a modular Python UNIX-style shell with command parsing, built-ins, environment variables, and I/O redirection. Developed unit tests for command parsing, tokenisation, built-in commands, environment-variable expansion, and I/O redirection using pytest}}
+        \resumeItem{\normalsize{Built a modular Python UNIX-style shell with command parsing, built-ins, environment variables, and I/O redirection. Developed unit tests for command parsing, tokenisation, built-in commands, environment-variable expansion, and I/O redirection using pytest.}}
       \resumeItemListEnd
       \vspace{-5pt}
 
-      \resumeProjectHeading{Stock Market Prediction Engine}{Python, PyTorch, Docker}{\href{https://github.com/stephendpurdue/stockmarketpredictor}{\color{blue}\underline{GitHub}}}
+      \resumeProjectHeading{Market Data Engine}{Python}{\href{https://github.com/stephendpurdue/stockmarketpredictor}{\color{blue}\underline{GitHub}}}
       \resumeItemListStart
-        \resumeItem{\normalsize{Built a Python/PyTorch daily stock-price forecasting service, engineering its data pipeline, backtesting workflow, and Docker-based deployment.}}
+        \resumeItem{\normalsize{Built a Python-based data ingestion, preprocessing, and visualisation pipeline for economic and market data, enabling efficient exploratory analysis and backtesting across workflows.}}
       \resumeItemListEnd
       \vspace{-5pt}
 
-      \resumeProjectHeading{Adaptive Combat Simulator}{Python, C\#, TensorFlow, Unity}{\href{https://github.com/stephendpurdue/Synapse}{\color{blue}\underline{GitHub}}}
+      \resumeProjectHeading{Adaptive Combat Simulator}{Python, C\#, TensorFlow}{\href{https://github.com/stephendpurdue/Synapse}{\color{blue}\underline{GitHub}}}
       \resumeItemListStart
-        \resumeItem{\normalsize{Implemented a PPO Reinforcement Learning algorithm using C\#, Python, and TensorFlow, achieving a 75\% win rate against a baseline agent over 150 evaluation episodes. Improved normalised episode reward from 0.32 to 0.87 over training.}}
+        \resumeItem{\normalsize{Implemented a PPO Reinforcement Learning algorithm using Python, C\# and TensorFlow, achieving a 75\% win rate against a baseline agent over 150 evaluation episodes. Improved normalised episode reward from 0.32 to 0.87 over training.}}
       \resumeItemListEnd
       \vspace{-5pt}
 
-      \resumeProjectHeading{Procedural Generation Algorithm}{C\#, Unity}{\href{https://github.com/stephendpurdue/Exodus}{\color{blue}\underline{GitHub}}}
+      \resumeProjectHeading{Procedural Generation Algorithm}{C\#}{\href{https://github.com/stephendpurdue/Exodus}{\color{blue}\underline{GitHub}}}
       \resumeItemListStart
-        \resumeItem{\normalsize{Engineered a scalable procedural generation system in Unity using C\# and Binary Space Partitioning to recursively subdivide space into room layouts and connective corridors in linear time. Reduced level build-time by 77\% by implementing modular, parameter-driven logic. Released on itch.io.}}
+        \resumeItem{\normalsize{Engineered a scalable procedural generation system in Unity using C\# and Binary Space Partitioning to recursively subdivide space into room layouts and connective corridors in linear time. Reduced level build-time by 77\% by implementing modular, parameter-driven logic.}}
       \resumeItemListEnd
       \vspace{-5pt}
 
@@ -240,13 +242,13 @@
 %
 
 %-----------PROGRAMMING SKILLS-----------
-\section{\color{black}TECHNICAL SKILLS}
+\section{\texorpdfstring{\color{black}TECHNICAL SKILLS}{TECHNICAL SKILLS}}
  \begin{itemize}[leftmargin=0in, label={}]
     \small{\item{
-    \textbf{\normalsize{Languages:}}{ \normalsize{Python, C\#, C/C++, SQL, Bash, TypeScript}} \\
+    \textbf{\normalsize{Languages:}}{ \normalsize{Python, C\#, C, C++, SQL, TypeScript}} \\
       \vspace{1.2pt}
       
-    \textbf{\normalsize{Technologies:}}{ \normalsize{AWS, CI/CD, Docker, Linux, Git, REST APIs, FastAPI}} \\
+    \textbf{\normalsize{Tools \& Frameworks:}}{ \normalsize{AWS, CI/CD, Docker, Linux, Git, REST APIs, FastAPI}} \\
       \vspace{1.2pt}
 
     \textbf{\normalsize{Machine Learning:}}{ \normalsize{PyTorch, TensorFlow, NumPy, Pandas, scikit-learn}} \\
